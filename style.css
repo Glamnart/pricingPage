@@ -1,0 +1,33 @@
+#navBar
+{
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+}
+
+#navBar span
+{
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+    gap: 52px;
+}
+
+#navBar button
+{
+    background: #fff;
+    border: 2px solid #e6e1e1;
+    border-radius: 32px;
+    color: #414244;
+    font-family: rebondG-Semi-Bold;
+    font-size: 14px;
+    margin-top: 10px;
+    width: 90px;
+    height:30px;
+}
+
+img
+{
+    width: 220px;
+    height: 65px;
+}
