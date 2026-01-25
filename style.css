@@ -82,3 +82,70 @@ img
     padding: 5px 0;
     width: 90%;
 }
+
+#prices
+{
+    display: flex;
+    justify-content: space-around;
+    flex-direction: column;
+}
+
+#prices div
+{
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+}
+
+#prices box
+{
+    display: flex;
+    font-family: rebondG-Bold;
+    padding: 5px;
+    width: 14%;
+}
+
+.selectedCurrency
+{
+    border: none;
+    border-bottom: 5px solid #0098da !important;
+    color: #000 !important;
+    background: transparent;
+    font-family: rebondG-Semi-Bold !important;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.unselectedCurrency{
+    background: transparent;
+    border: none;
+        border-bottom-width: medium;
+        border-bottom-style: none;
+        border-bottom-color: currentcolor;
+    border-bottom: 1px solid #cef0fe;
+    color: grey;
+    font-family: rebondG-Semi-Bold !important;
+    font-size: 16px;
+}
+
+.inactive
+{
+    background: #fff;
+    border: none;
+    color: grey;
+    font-size: 14px;
+    padding: 0;
+    width: 40%;
+}
+
+.current 
+{
+    background: #fff;
+    border:none;
+    border-bottom: 3px solid #0098da;
+    color: #000;
+    font-weight: 700;
+    font-size: 14px;
+    padding: 0;
+    width: 40%;
+}
