@@ -1,3 +1,8 @@
+body
+{
+    margin: 0px;
+}
+
 #navBar
 {
     display: flex;
@@ -217,4 +222,34 @@ img
 
 #tableButton:hover{
     background-color: #dee2e6 !important;
+}
+
+#comparePrice
+{
+    background: #fff !important;
+    border: 1px solid #c2c1c1;
+    border-radius: 20px;
+    overflow-x: auto;
+    padding: 30px;
+    position: relative;
+    z-index: 2;
+    margin: 50px 30px 30px 20px;
+}
+
+th
+{
+    border: 1px solid #e5e4e4;
+    padding: 1.4rem 1.4rem 1.4rem 30px;
+}
+
+td
+{
+    border: 1px solid #e5e4e4;
+    padding: 1.4rem 1.4rem 1.4rem 30px;
+}
+
+#footer
+{
+    text-align: center !important;
+    background-color: #d3d3d3 !important;
 }
