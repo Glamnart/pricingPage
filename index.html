@@ -1,16 +1,17 @@
 <!doctype html>
 <head>
   <title>Pricing Page</title>
+  <link href="style.css" rel="stylesheet" />
 </head>
 <body>
   <div id="navBar">
     <img src="new-logo.91e7618b0d9c0c56b506.png" alt="educare logo" />
     <span>
-      <h4>Products</h4>
-      <h4>Industries Served</h4>
-      <h4>Pricing</h4>
-      <h4>Resources</h4>
-      <h4>Company</h4>
+      <h5>Products</h5>
+      <h5>Industries Served</h5>
+      <h5>Pricing</h5>
+      <h5>Resources</h5>
+      <h5>Company</h5>
     </span>
     <span>
       <button>Log in</button>
@@ -24,22 +25,22 @@
       With what you need (when you need it)
     </span>
     <box>
-      <box> School </box>
-      <box> Business </box>
+      <button class="selected">School</button>
+      <button class="notSelected">Business</button>
     </box>
   </div>
 
   <div id="prices">
     <div>
       <box>
-        <box>Monthly</box>
-        <box>Yearly</box>
+        <button class="current">Monthly</button>
+        <button class="inactive">Yearly</button>
       </box>
       <box>
-        <box>NGN</box>
-        <box>USD</box>
-        <box>GBP</box>
-        <box>EUR</box>
+        <button class="selectedCurrency">NGN</button>
+        <button class="unselectedCurrency">USD</button>
+        <button class="unselectedCurrency">GBP</button>
+        <button class="unselectedCurrency">EUR</button>
       </box>
     </div>
     <div>
@@ -52,7 +53,7 @@
         <button>Get started</button>
         <span id="standardPackage"> </span>
       </div>
-      <div class="priceCard">
+      <div class="priceCard recommended">
         <h4>Premium</h4>
         <span>
           <h3 id="premiumPrice"></h3>
@@ -68,8 +69,9 @@
         <span id="enterprisePackage"> </span>
       </div>
     </div>
-    <button>Compare all features</button>
   </div>
+
+  <button id="tableButton">Compare all features</button>
 
   <div id="comparePrice">
     <table>
@@ -92,7 +94,7 @@
           <td>Bulk Sms</td>
         </tr>
         <tr>
-          <td>Mailbox</td>
+          <td>Mailbutton</td>
         </tr>
         <tr>
           <td>Calendar</td>
@@ -155,12 +157,13 @@
     </table>
   </div>
 
-  <div id="footer"></div>
-  <h2>Onboarding</h2>
-  <div>
-    Our Onboarding Experts have extensive experience working with numerous
-    businesses worldwide. They are available to assist you with setting up your
-    business dashboard, improving your team’s workflow, and ensuring your
-    company fully adopts the platform successfully.
+  <div id="footer">
+    <h2>Onboarding</h2>
+    <div>
+      Our Onboarding Experts have extensive experience working with numerous
+      businesses worldwide. They are available to assist you with setting up
+      your business dashboard, improving your team’s workflow, and ensuring your
+      company fully adopts the platform successfully.
+    </div>
   </div>
 </body>

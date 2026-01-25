@@ -1,0 +1,255 @@
+body
+{
+    margin: 0px;
+}
+
+#navBar
+{
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+}
+
+#navBar span
+{
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+    gap: 52px;
+}
+
+#navBar button
+{
+    background: #fff;
+    border: 2px solid #e6e1e1;
+    border-radius: 32px;
+    color: #414244;
+    font-family: rebondG-Semi-Bold;
+    font-size: 14px;
+    margin-top: 10px;
+    width: 90px;
+    height:30px;
+}
+
+img
+{
+    width: 220px;
+    height: 65px;
+    padding-bottom: 10px;
+}
+
+#description
+{
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+    background: linear-gradient(90deg,#f2fafd 72%,#fff);
+}
+
+#description span
+{
+    margin-bottom: auto;
+    margin-top: 100px;
+}
+
+#description box 
+{
+    border: 2px solid #cef0ff;
+    border-radius: 35px;
+    display: flex;
+    font-family: rebondG-Bold;
+    margin-top: -30px;
+    padding: 8px 3px;
+    width: 18%;
+    margin-left: 730px;
+}
+
+.notSelected
+{
+    background: transparent;
+    border: none;
+    color: grey;
+    font-size: 16px;
+    padding: 5px 0;
+    width: 90%;
+}
+
+.selected
+{
+    background: #0098da;
+    border: none;
+    border-radius: 35px;
+    color: #fff;
+    font-weight: 700;
+    font-size: 16px;
+    padding: 5px 0;
+    width: 90%;
+}
+
+#prices
+{
+    display: flex;
+    justify-content: space-around;
+    flex-direction: column;
+    margin: 50px 200px 0px 200px;
+}
+
+#prices div
+{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+}
+
+#prices :nth-child(2)
+{
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+}
+
+#prices box
+{
+    display: flex;
+    font-family: rebondG-Bold;
+    padding: 5px;
+    width: 14%;
+}
+
+.selectedCurrency
+{
+    border: none;
+    border-bottom: 5px solid #0098da !important;
+    color: #000 !important;
+    background: transparent;
+    font-family: rebondG-Semi-Bold !important;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.unselectedCurrency{
+    background: transparent;
+    border: none;
+        border-bottom-width: medium;
+        border-bottom-style: none;
+        border-bottom-color: currentcolor;
+    border-bottom: 1px solid #cef0fe;
+    color: grey;
+    font-family: rebondG-Semi-Bold !important;
+    font-size: 16px;
+}
+
+.inactive
+{
+    background: #fff;
+    border: none;
+    color: grey;
+    font-size: 14px;
+    padding: 0;
+    width: 40%;
+}
+
+.current 
+{
+    background: #fff;
+    border:none;
+    border-bottom: 3px solid #0098da;
+    color: #000;
+    font-weight: 700;
+    font-size: 14px;
+    padding: 0;
+    width: 40%;
+}
+
+.priceCard
+{
+    display: flex;
+    flex-direction: column !important;
+    margin-top: 50px;
+    border: 1px solid #e6e6e6;
+    border-bottom-left-radius: 10px;
+    border-top-left-radius: 10px;
+    box-shadow: 0 0 1px 1px #9a9999;
+    padding: 30px;
+}
+
+.priceCard button
+{
+    background: #0098da;
+    border: 1px solid #414244;
+    border-radius: 35px;
+    color: #fff;
+    font-family: rebondG-Semi-Bold;
+    font-size: 14px;
+    margin: 40px 0;
+    padding: 8px 20px;
+    width: 100% !important;
+}
+
+.priceCard button:hover
+{
+    background-color: #cef0ff;
+    color: #414244;
+}
+
+.recommended
+{
+    background: #cef0ff;
+    border: 2px solid #0098da;
+    border-radius: 10px;
+    margin-top: -20px;
+    padding: 30px;
+    position: relative !important;
+    z-index: 2;
+}
+
+#tableButton{
+    border: 1px solid #d6d2d2 !important;
+    border-radius: 35px !important;
+    box-shadow: 0 0 3px 3px #f9f6f6 !important;
+    font-family: brother-regular;
+    margin-left: 43%;
+    margin-top: 100px;
+    text-align: center !important;
+    width: 230px;
+    background-color: #fff;
+    font-size: 1rem;
+    overflow-anchor: none;
+    color: #000;
+}
+
+#tableButton:hover{
+    background-color: #dee2e6 !important;
+}
+
+#comparePrice
+{
+    background: #fff !important;
+    border: 1px solid #c2c1c1;
+    border-radius: 20px;
+    overflow-x: auto;
+    padding: 30px;
+    position: relative;
+    z-index: 2;
+    margin: 50px 30px 30px 20px;
+}
+
+th
+{
+    border: 1px solid #e5e4e4;
+    padding: 1.4rem 1.4rem 1.4rem 30px;
+}
+
+td
+{
+    border: 1px solid #e5e4e4;
+    padding: 1.4rem 1.4rem 1.4rem 30px;
+}
+
+#footer
+{
+    text-align: center !important;
+    background-color: #d3d3d3 !important;
+}
