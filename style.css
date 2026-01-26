@@ -194,12 +194,19 @@ body
     color: #414244;
 }
 
+.priceCard h1
+{
+    font-weight: bolder;
+    color: #161617;
+    margin: 0px;
+}
+
 .recommended
 {
     background: #cef0ff;
     border: 2px solid #0098da;
     border-radius: 10px;
-    margin-top: -20px;
+    margin: -20px 0px -60px 0px;
     padding: 30px;
     position: relative !important;
     z-index: 2;
