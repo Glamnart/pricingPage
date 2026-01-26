@@ -1,169 +1,241 @@
 <!doctype html>
-<head>
-  <title>Pricing Page</title>
-  <link href="style.css" rel="stylesheet" />
-</head>
-<body>
-  <div id="navBar">
-    <img src="new-logo.91e7618b0d9c0c56b506.png" alt="educare logo" />
-    <span>
-      <h5>Products</h5>
-      <h5>Industries Served</h5>
-      <h5>Pricing</h5>
-      <h5>Resources</h5>
-      <h5>Company</h5>
-    </span>
-    <span>
-      <button>Log in</button>
-      <button>Sign up</button>
-    </span>
-  </div>
+<html>
+  <head>
+    <title>Pricing Page</title>
+    <link href="style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <div id="navBar">
+      <img src="new-logo.91e7618b0d9c0c56b506.png" alt="educare logo" />
+      <span>
+        <h5>Products</h5>
+        <h5>Industries Served</h5>
+        <h5>Pricing</h5>
+        <h5>Resources</h5>
+        <h5>Company</h5>
+      </span>
+      <span>
+        <button>Log in</button>
+        <button>Sign up</button>
+      </span>
+    </div>
 
-  <div id="description">
-    <span>
-      <h2>Grow better with the right plan</h2>
-      With what you need (when you need it)
-    </span>
-    <box>
-      <button class="selected">School</button>
-      <button class="notSelected">Business</button>
-    </box>
-  </div>
-
-  <div id="prices">
-    <div>
+    <div id="description">
+      <span>
+        <h2>Grow better with the right plan</h2>
+        With what you need (when you need it)
+      </span>
       <box>
-        <button class="current">Monthly</button>
-        <button class="inactive">Yearly</button>
-      </box>
-      <box>
-        <button class="selectedCurrency">NGN</button>
-        <button class="unselectedCurrency">USD</button>
-        <button class="unselectedCurrency">GBP</button>
-        <button class="unselectedCurrency">EUR</button>
+        <button id="school" class="selected">School</button>
+        <button id="business" class="notSelected">Business</button>
       </box>
     </div>
-    <div>
-      <div class="priceCard">
-        <h4>Standard</h4>
-        <span>
-          <h3 id="standardPrice"></h3>
-          <p class="priceText"></p>
-        </span>
-        <button>Get started</button>
-        <span id="standardPackage"> </span>
+
+    <div id="prices">
+      <div>
+        <box>
+          <button id="month" class="current">Monthly</button>
+          <button id="year" class="inactive">Yearly</button>
+        </box>
+        <box>
+          <button id="ngn" class="selectedCurrency">NGN</button>
+          <button id="usd" class="unselectedCurrency">USD</button>
+          <button id="gbp" class="unselectedCurrency">GBP</button>
+          <button id="eur" class="unselectedCurrency">EUR</button>
+        </box>
       </div>
-      <div class="priceCard recommended">
-        <h4>Premium</h4>
-        <span>
-          <h3 id="premiumPrice"></h3>
-          <p class="priceText"></p>
-        </span>
-        <button>Get started</button>
-        <span id="premiumPackage"> </span>
-      </div>
-      <div class="priceCard">
-        <h4>Enterprise</h4>
-        <h3>Contact Us</h3>
-        <button>Get started</button>
-        <span id="enterprisePackage"> </span>
+      <div>
+        <div class="priceCard">
+          <h4>Standard</h4>
+          <span>
+            <h3 id="standardPrice"></h3>
+            <p class="priceText"></p>
+          </span>
+          <button>Get started</button>
+          <span id="standardPackage"> </span>
+        </div>
+        <div class="priceCard recommended">
+          <h4>Premium</h4>
+          <span>
+            <h3 id="premiumPrice"></h3>
+            <p class="priceText"></p>
+          </span>
+          <button>Get started</button>
+          <span id="premiumPackage"> </span>
+        </div>
+        <div class="priceCard">
+          <h4>Enterprise</h4>
+          <h3>Contact Us</h3>
+          <button>Get started</button>
+          <span id="enterprisePackage"> </span>
+        </div>
       </div>
     </div>
-  </div>
 
-  <button id="tableButton">Compare all features</button>
+    <button id="tableButton">Compare all features</button>
 
-  <div id="comparePrice">
-    <table>
-      <thead>
-        <tr>
-          <th></th>
-          <th>Standard</th>
-          <th>Premium</th>
-          <th>Enterprise</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>Report Card</td>
-        </tr>
-        <tr>
-          <td>Assignment</td>
-        </tr>
-        <tr>
-          <td>Bulk Sms</td>
-        </tr>
-        <tr>
-          <td>Mailbutton</td>
-        </tr>
-        <tr>
-          <td>Calendar</td>
-        </tr>
-        <tr>
-          <td>Class Attendance</td>
-        </tr>
-        <tr>
-          <td>All Standard Features</td>
-        </tr>
-        <tr>
-          <td>Library Management</td>
-        </tr>
-        <tr>
-          <td>Finance Management</td>
-        </tr>
-        <tr>
-          <td>Human Resource Manager</td>
-        </tr>
-        <tr>
-          <td>Feedback Manager</td>
-        </tr>
-        <tr>
-          <td>Medicals</td>
-        </tr>
-        <tr>
-          <td>Computer Based Test</td>
-        </tr>
-        <tr>
-          <td>Lesson Planner</td>
-        </tr>
-        <tr>
-          <td>Timetable</td>
-        </tr>
-        <tr>
-          <td>Pastoral</td>
-        </tr>
-        <tr>
-          <td>Transport System</td>
-        </tr>
-        <tr>
-          <td>One-time Custom Report (at onboarding)</td>
-        </tr>
-        <tr>
-          <td>All Premium Features</td>
-        </tr>
-        <tr>
-          <td>Parent Mobile App</td>
-        </tr>
-        <tr>
-          <td>Custom Request (Unlimited)</td>
-        </tr>
-        <tr>
-          <td>Data Migration</td>
-        </tr>
-        <tr>
-          <td>Priority Support</td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-
-  <div id="footer">
-    <h2>Onboarding</h2>
-    <div>
-      Our Onboarding Experts have extensive experience working with numerous
-      businesses worldwide. They are available to assist you with setting up
-      your business dashboard, improving your team’s workflow, and ensuring your
-      company fully adopts the platform successfully.
+    <div id="comparePrice">
+      <table>
+        <thead>
+          <tr>
+            <th></th>
+            <th>Standard</th>
+            <th>Premium</th>
+            <th>Enterprise</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Report Card</td>
+            <td><img src="ticked.svg" /></td>
+            <td><img src="ticked.svg" /></td>
+            <td><img src="ticked.svg" /></td>
+          </tr>
+          <tr>
+            <td>Assignment</td>
+            <td><img src="ticked.svg" /></td>
+            <td><img src="ticked.svg" /></td>
+            <td><img src="ticked.svg" /></td>
+          </tr>
+          <tr>
+            <td>Bulk Sms</td>
+            <td><img src="ticked.svg" /></td>
+            <td><img src="ticked.svg" /></td>
+            <td><img src="ticked.svg" /></td>
+          </tr>
+          <tr>
+            <td>Mailbutton</td>
+            <td><img src="ticked.svg" /></td>
+            <td><img src="ticked.svg" /></td>
+            <td><img src="ticked.svg" /></td>
+          </tr>
+          <tr>
+            <td>Calendar</td>
+            <td><img src="ticked.svg" /></td>
+            <td><img src="ticked.svg" /></td>
+            <td><img src="ticked.svg" /></td>
+          </tr>
+          <tr>
+            <td>Class Attendance</td>
+            <td><img src="ticked.svg" /></td>
+            <td><img src="ticked.svg" /></td>
+            <td><img src="ticked.svg" /></td>
+          </tr>
+          <tr>
+            <td>All Standard Features</td>
+            <td><img src="cancel.svg" /></td>
+            <td><img src="ticked.svg" /></td>
+            <td><img src="ticked.svg" /></td>
+          </tr>
+          <tr>
+            <td>Library Management</td>
+            <td><img src="cancel.svg" /></td>
+            <td><img src="ticked.svg" /></td>
+            <td><img src="ticked.svg" /></td>
+          </tr>
+          <tr>
+            <td>Finance Management</td>
+            <td><img src="cancel.svg" /></td>
+            <td><img src="ticked.svg" /></td>
+            <td><img src="ticked.svg" /></td>
+          </tr>
+          <tr>
+            <td>Human Resource Manager</td>
+            <td><img src="cancel.svg" /></td>
+            <td><img src="ticked.svg" /></td>
+            <td><img src="ticked.svg" /></td>
+          </tr>
+          <tr>
+            <td>Feedback Manager</td>
+            <td><img src="cancel.svg" /></td>
+            <td><img src="ticked.svg" /></td>
+            <td><img src="ticked.svg" /></td>
+          </tr>
+          <tr>
+            <td>Medicals</td>
+            <td><img src="cancel.svg" /></td>
+            <td><img src="ticked.svg" /></td>
+            <td><img src="ticked.svg" /></td>
+          </tr>
+          <tr>
+            <td>Computer Based Test</td>
+            <td><img src="cancel.svg" /></td>
+            <td><img src="ticked.svg" /></td>
+            <td><img src="ticked.svg" /></td>
+          </tr>
+          <tr>
+            <td>Lesson Planner</td>
+            <td><img src="cancel.svg" /></td>
+            <td><img src="ticked.svg" /></td>
+            <td><img src="ticked.svg" /></td>
+          </tr>
+          <tr>
+            <td>Timetable</td>
+            <td><img src="cancel.svg" /></td>
+            <td><img src="ticked.svg" /></td>
+            <td><img src="ticked.svg" /></td>
+          </tr>
+          <tr>
+            <td>Pastoral</td>
+            <td><img src="cancel.svg" /></td>
+            <td><img src="ticked.svg" /></td>
+            <td><img src="ticked.svg" /></td>
+          </tr>
+          <tr>
+            <td>Transport System</td>
+            <td><img src="cancel.svg" /></td>
+            <td><img src="ticked.svg" /></td>
+            <td><img src="ticked.svg" /></td>
+          </tr>
+          <tr>
+            <td>One-time Custom Report (at onboarding)</td>
+            <td><img src="cancel.svg" /></td>
+            <td><img src="ticked.svg" /></td>
+            <td><img src="ticked.svg" /></td>
+          </tr>
+          <tr>
+            <td>All Premium Features</td>
+            <td><img src="cancel.svg" /></td>
+            <td><img src="cancel.svg" /></td>
+            <td><img src="ticked.svg" /></td>
+          </tr>
+          <tr>
+            <td>Parent Mobile App</td>
+            <td><img src="cancel.svg" /></td>
+            <td><img src="cancel.svg" /></td>
+            <td><img src="ticked.svg" /></td>
+          </tr>
+          <tr>
+            <td>Custom Request (Unlimited)</td>
+            <td><img src="cancel.svg" /></td>
+            <td><img src="cancel.svg" /></td>
+            <td><img src="ticked.svg" /></td>
+          </tr>
+          <tr>
+            <td>Data Migration</td>
+            <td><img src="cancel.svg" /></td>
+            <td><img src="cancel.svg" /></td>
+            <td><img src="ticked.svg" /></td>
+          </tr>
+          <tr>
+            <td>Priority Support</td>
+            <td><img src="cancel.svg" /></td>
+            <td><img src="cancel.svg" /></td>
+            <td><img src="ticked.svg" /></td>
+          </tr>
+        </tbody>
+      </table>
     </div>
-  </div>
-</body>
+
+    <div id="footer">
+      <h2>Onboarding</h2>
+      <div>
+        Our Onboarding Experts have extensive experience working with numerous
+        businesses worldwide. They are available to assist you with setting up
+        your business dashboard, improving your team’s workflow, and ensuring
+        your company fully adopts the platform successfully.
+      </div>
+    </div>
+  </body>
+  <script src="script.js"></script>
+</html>

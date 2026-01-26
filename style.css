@@ -226,14 +226,15 @@ img
 
 #comparePrice
 {
+    display: flex;
     background: #fff !important;
     border: 1px solid #c2c1c1;
     border-radius: 20px;
     overflow-x: auto;
-    padding: 30px;
     position: relative;
     z-index: 2;
     margin: 50px 30px 30px 20px;
+    justify-content: center;
 }
 
 th
