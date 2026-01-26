@@ -31,11 +31,11 @@ body
     height:30px;
 }
 
-img
+#navBar img
 {
-    width: 220px;
-    height: 65px;
-    padding-bottom: 10px;
+    width: 220px !important;
+    height: 65px !important;
+    padding-bottom: 10px !important;
 }
 
 #description
@@ -103,10 +103,10 @@ img
     flex-direction: row;
 }
 
-#prices :nth-child(2)
+#cards
 {
     display: flex;
-    justify-content: center;
+    justify-content: center !important;
     flex-direction: row;
 }
 
@@ -252,5 +252,20 @@ td
 #footer
 {
     text-align: center !important;
-    background-color: #d3d3d3 !important;
+    background-color: #f0f0f0 !important;
+}
+
+.list-unstyled {
+  list-style: none;
+}
+
+li{
+ border-top: 1px solid #e7e7e7 !important;
+  padding: 10px 0;
+}
+
+img
+{
+    width:30px;
+    height: 30px;
 }
