@@ -15,6 +15,7 @@ document.addEventListener("DOMContentLoaded", function(){
     month.click();
     school.click();
     currency[0].click();
+    document.getElementById("tableButton").click();
 }
 )
 
@@ -376,5 +377,16 @@ business.addEventListener("click", function (){
             standardPrice.innerHTML = "&#8364;"+ 28.8 + "0";
             premiumPrice.innerHTML = "&#8364;"+ 6*12 + ".00";
         }
+    }
+})
+
+document.getElementById("tableButton").addEventListener("click", function (){
+    if(document.getElementById("comparePrice").style.display != "none")
+    {
+        document.getElementById("comparePrice").style.display = "none"
+    }
+    else 
+    {
+        document.getElementById("comparePrice").style.display = "flex"
     }
 })
